@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Playlist UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h2>Now Playing</h2>
+  </div>
+
+  <!-- ALBUM ART -->
+  <div class="album">
+    <img src="apt.jpeg" alt="Album Art">
+  </div>
+
+  <!-- SONG INFO -->
+  <div class="info">
+    <h3>APT</h3>
+    <p>ROSĒ and BRUNO MARS</p>
+  </div>
+
+  <!-- PROGRESS BAR -->
+  <div class="progress">
+    <span class="start">0:45</span>
+    <div class="bar">
+      <div class="fill"></div>
+    </div>
+    <span class="end">3:20</span>
+  </div>
+
+  <!-- CONTROLS -->
+  <div class="controls">
+    
+    <button class="icon">⏮</button>
+
+    <input type="checkbox" id="play-toggle">
+    <label for="play-toggle" class="play"></label>
+
+    <button class="icon">⏭</button>
+  </div>
+
+  <!-- PLAYLIST -->
+  <div class="playlist">
+    <div class="track active">
+      <span>01</span>
+      <div>
+        <h3>APT</h3>
+    <p>ROSĒ and BRUNO MARS</p>
+      </div>
+    </div>
+
+    <div class="track">
+      <span>02</span>
+      <div>
+        <h4>Midnight Coffee</h4>
+        <p>Chill Beats</p>
+      </div>
+    </div>
+
+    <div class="track">
+      <span>03</span>
+      <div>
+        <h4>Slow Rain</h4>
+        <p>Ambient Soul</p>
+      </div>
+    </div>
+  </div>
+  <!-- DROPDOWN -->
+<div class="dropdown">
+  <div class="drop-btn">
+    <img src="butter.png" alt="Profile">
+    <span>Playlist ▾</span>
+  </div>
+
+  <div class="drop-menu">
+    <div class="drop-item">
+      <img src="heart.jpeg" alt="">
+      <p>Liked Songs</p>
+    </div>
+
+    <div class="drop-item">
+      <img src="resent.jpeg" alt="">
+      <p>Recently Played</p>
+    </div>
+
+    <div class="drop-item">
+      <img src="mix.jpeg" alt="">
+      <p>My Mix</p>
+    </div>
+  </div>
+</div>
+
+
+</div>
+
+</body>
+</html>
